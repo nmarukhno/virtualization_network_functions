@@ -1,0 +1,19 @@
+all:
+  vars:
+    # The generated inventory is assumed to be used from the clab host.
+    # Hence no http proxy should be used. Therefore we make sure the http
+    # module does not attempt using any global http proxy.
+    ansible_httpapi_use_proxy: false
+  children:
+    linux:
+      hosts:
+        clab-marukhno-l2-pc1:
+          ansible_host: 10.102.17.2
+        clab-marukhno-l2-pc2:
+          ansible_host: 10.102.17.3
+    sonic-vs:
+      hosts:
+        clab-marukhno-l2-r1:
+          ansible_host: 10.102.17.4
+        clab-marukhno-l2-r2:
+          ansible_host: 10.102.17.5

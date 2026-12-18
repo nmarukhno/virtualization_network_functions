@@ -1,0 +1,196 @@
+{
+  "name": "marukhno-l2",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "clab-marukhno-l2",
+        "bridge": "br-f6050b26e3a3",
+        "ipv4-subnet": "10.102.17.0/24",
+        "ipv4-gw": "10.102.17.1",
+        "external-access": true,
+        "ipam": {
+          "provider": "containerlab"
+        }
+      }
+    }
+  },
+  "ssh-pub-keys": [],
+  "nodes": {
+    "pc1": {
+      "index": "0",
+      "shortname": "pc1",
+      "longname": "clab-marukhno-l2-pc1",
+      "fqdn": "pc1.marukhno-l2.io",
+      "group": "",
+      "labdir": "/home/nmarukhno/nfv-labs-marukhno/lab2/clab-marukhno-l2/pc1",
+      "kind": "linux",
+      "image": "lab-tools:1.0",
+      "mgmt-net": "clab-marukhno-l2",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.102.17.2",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-f6050b26e3a3",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/nmarukhno/nfv-labs-marukhno/lab2/clab-marukhno-l2/pc1",
+        "clab-node-longname": "clab-marukhno-l2-pc1",
+        "clab-node-name": "pc1",
+        "clab-node-type": "",
+        "clab-owner": "nmarukhno",
+        "clab-topo-file": "/home/nmarukhno/nfv-labs-marukhno/lab2/lab2.clab.yml",
+        "containerlab": "marukhno-l2"
+      },
+      "port-bindings": [
+      ]
+    },
+    "pc2": {
+      "index": "1",
+      "shortname": "pc2",
+      "longname": "clab-marukhno-l2-pc2",
+      "fqdn": "pc2.marukhno-l2.io",
+      "group": "",
+      "labdir": "/home/nmarukhno/nfv-labs-marukhno/lab2/clab-marukhno-l2/pc2",
+      "kind": "linux",
+      "image": "lab-tools:1.0",
+      "mgmt-net": "clab-marukhno-l2",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.102.17.3",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-f6050b26e3a3",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/nmarukhno/nfv-labs-marukhno/lab2/clab-marukhno-l2/pc2",
+        "clab-node-longname": "clab-marukhno-l2-pc2",
+        "clab-node-name": "pc2",
+        "clab-node-type": "",
+        "clab-owner": "nmarukhno",
+        "clab-topo-file": "/home/nmarukhno/nfv-labs-marukhno/lab2/lab2.clab.yml",
+        "containerlab": "marukhno-l2"
+      },
+      "port-bindings": [
+      ]
+    },
+    "r1": {
+      "index": "2",
+      "shortname": "r1",
+      "longname": "clab-marukhno-l2-r1",
+      "fqdn": "r1.marukhno-l2.io",
+      "group": "",
+      "labdir": "/home/nmarukhno/nfv-labs-marukhno/lab2/clab-marukhno-l2/r1",
+      "kind": "sonic-vs",
+      "image": "sonic-course:202511",
+      "mgmt-net": "clab-marukhno-l2",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.102.17.4",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-f6050b26e3a3",
+        "clab-node-group": "",
+        "clab-node-kind": "sonic-vs",
+        "clab-node-lab-dir": "/home/nmarukhno/nfv-labs-marukhno/lab2/clab-marukhno-l2/r1",
+        "clab-node-longname": "clab-marukhno-l2-r1",
+        "clab-node-name": "r1",
+        "clab-node-type": "",
+        "clab-owner": "nmarukhno",
+        "clab-topo-file": "/home/nmarukhno/nfv-labs-marukhno/lab2/lab2.clab.yml",
+        "containerlab": "marukhno-l2"
+      },
+      "port-bindings": [
+      ]
+    },
+    "r2": {
+      "index": "3",
+      "shortname": "r2",
+      "longname": "clab-marukhno-l2-r2",
+      "fqdn": "r2.marukhno-l2.io",
+      "group": "",
+      "labdir": "/home/nmarukhno/nfv-labs-marukhno/lab2/clab-marukhno-l2/r2",
+      "kind": "sonic-vs",
+      "image": "sonic-course:202511",
+      "mgmt-net": "clab-marukhno-l2",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.102.17.5",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-f6050b26e3a3",
+        "clab-node-group": "",
+        "clab-node-kind": "sonic-vs",
+        "clab-node-lab-dir": "/home/nmarukhno/nfv-labs-marukhno/lab2/clab-marukhno-l2/r2",
+        "clab-node-longname": "clab-marukhno-l2-r2",
+        "clab-node-name": "r2",
+        "clab-node-type": "",
+        "clab-owner": "nmarukhno",
+        "clab-topo-file": "/home/nmarukhno/nfv-labs-marukhno/lab2/lab2.clab.yml",
+        "containerlab": "marukhno-l2"
+      },
+      "port-bindings": [
+      ]
+    }
+  },
+  "links": [
+    {
+      "endpoints": {
+        "a": {
+          "node": "pc1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:76:9b:bd",
+          "peer": "z"
+        },
+        "z": {
+          "node": "r1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:f5:34:b5",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "r1",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:26:8f:a2",
+          "peer": "z"
+        },
+        "z": {
+          "node": "r2",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:06:28:00",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "pc2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:6b:ad:b6",
+          "peer": "z"
+        },
+        "z": {
+          "node": "r2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:da:d5:e8",
+          "peer": "a"
+        }
+      }
+    }
+  ]
+}

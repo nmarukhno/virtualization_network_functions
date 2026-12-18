@@ -1,0 +1,21 @@
+---
+pc1:
+    username: 
+    password: 
+    platform: linux
+    hostname: 10.102.17.2
+pc2:
+    username: 
+    password: 
+    platform: linux
+    hostname: 10.102.17.3
+r1:
+    username: 
+    password: 
+    platform: sonic-vs
+    hostname: 10.102.17.4
+r2:
+    username: 
+    password: 
+    platform: sonic-vs
+    hostname: 10.102.17.5
